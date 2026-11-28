@@ -1,5 +1,27 @@
 [
   {
+    "slug": "crisppdf",
+    "name": "CrispPDF",
+    "tagline": "Ultra-lightweight (269 KB) Android PDF reader with full-pixel clarity, 1:1 vector zoom, and smooth page-by-page or vertical scrolling.",
+    "version": "1.0.0",
+    "packageId": "com.crisppdf.reader",
+    "minAndroid": "Android 8.0+ (API 26)",
+    "sizeLabel": "269 KB",
+    "updatedAt": "2026-11-28",
+    "sha256": "a351ec19b655282e938312bb3ccaf17a3fa77104ae4acdf71ce804958d74176d",
+    "readmePath": "apps/crisppdf/README.md",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/crisppdf-v1.0.0/CrispPDF-v1.0.0.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/crisppdf-v1.0.0",
+    "preview": {
+      "title": "CrispPDF · 1 / 12",
+      "items": [
+        { "text": "Full-pixel rendering + 1:1 vector zoom", "done": true },
+        { "text": "Smooth scroll-down & page-by-page modes", "done": true },
+        { "text": "269 KB · Zero ads · Minimalist UI", "done": true }
+      ]
+    }
+  },
+  {
     "slug": "quickbill",
     "name": "QuickBill India",
     "tagline": "Offline-first GST invoice maker, UPI QR billing & expense tracker for Indian freelancers and solo workers.",
