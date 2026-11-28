@@ -3,14 +3,22 @@
     "slug": "daylist",
     "name": "Daylist",
     "tagline": "A quiet, minimal Android To-Do app with Puter.js cloud sync and offline-first speed.",
-    "version": "1.0",
+    "version": "1.1",
     "packageId": "com.daylist.app",
     "minAndroid": "Android 8.0+ (API 26)",
     "sizeLabel": "2.6 MB",
     "updatedAt": "2026-11-28",
-    "sha256": "41ee36128a9cba011c98f746082531ee7b31e3a3899746c21e2a84083d3ad3d6",
+    "sha256": "d24d2660c1e185beca64cddb4d74320648ce27f3c39610342b0beccb2cdcda2d",
     "readmePath": "apps/daylist/README.md",
-    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/daylist-v1.0/Daylist-v1.0.apk",
-    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/daylist-v1.0"
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/daylist-v1.1/Daylist-v1.1.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/daylist-v1.1",
+    "preview": {
+      "title": "Today",
+      "items": [
+        { "text": "Finish reading design notes", "done": true },
+        { "text": "Pick up groceries on the way", "done": false },
+        { "text": "Review weekly plan", "done": false }
+      ]
+    }
   }
 ]

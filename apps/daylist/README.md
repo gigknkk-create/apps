@@ -26,7 +26,7 @@ Daylist is designed to feel calm, fast, and distraction-free — no bloated dash
 
 ## How to Install the APK on Android
 
-1. Tap the **Download APK** button above to download `Daylist-v1.0.apk`.
+1. Tap the **Download APK** button above to download `Daylist-v1.1.apk`.
 2. Open the downloaded `.apk` file from your notification shade or **Files** app.
 3. If Android prompts *"For your security, your phone currently isn't allowed to install unknown apps from this source"*, tap **Settings**, turn on **Allow from this source**, and go back to tap **Install**.
 4. Open **Daylist** from your home screen or app drawer.
@@ -36,8 +36,9 @@ Daylist is designed to feel calm, fast, and distraction-free — no bloated dash
 ## Technical Details
 
 - **Package ID:** `com.daylist.app`
-- **Version:** `1.0`
+- **Version:** `1.1`
 - **Minimum Android:** Android 8.0 Oreo (API 26)
 - **Target SDK:** Android 16 (API 36)
+- **Typography:** Bundled `Plus Jakarta Sans` variable font with Android system font-scale support
 - **Permissions:** `INTERNET` and `ACCESS_NETWORK_STATE` (used only for loading Puter.js and syncing your tasks when signed in)
 - **APK Size:** `2.6 MB`

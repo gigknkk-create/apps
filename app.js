@@ -15,6 +15,9 @@
   const releaseLinkEl = document.getElementById("release-link");
   const copyShaBtn = document.getElementById("copy-sha-btn");
   const shaLineEl = document.getElementById("sha-line");
+  const previewFrameEl = document.getElementById("preview-frame");
+  const previewTitleEl = document.getElementById("preview-title");
+  const previewListEl = document.getElementById("preview-list");
   const readmeRawLinkEl = document.getElementById("readme-raw-link");
   const readmeBodyEl = document.getElementById("readme-body");
 
@@ -145,6 +148,27 @@
     }
   }
 
+  function renderPreview(preview) {
+    if (!preview || !Array.isArray(preview.items) || preview.items.length === 0) {
+      previewFrameEl.classList.add("hidden");
+      return;
+    }
+    previewFrameEl.classList.remove("hidden");
+    previewTitleEl.textContent = preview.title || "Today";
+    previewListEl.innerHTML = "";
+    for (const row of preview.items) {
+      const div = document.createElement("div");
+      div.className = "preview-item" + (row.done ? " done" : "");
+      const check = document.createElement("span");
+      check.className = "preview-check";
+      const label = document.createElement("span");
+      label.textContent = row.text || "";
+      div.appendChild(check);
+      div.appendChild(label);
+      previewListEl.appendChild(div);
+    }
+  }
+
   async function loadApp() {
     try {
       const res = await fetch("apps.json", { cache: "no-store" });
@@ -159,6 +183,7 @@
       const selected = apps.find((a) => a.slug === requested) || apps[0];
 
       renderSwitcher(apps, selected.slug);
+      renderPreview(selected.preview);
 
       document.title = `${selected.name} v${selected.version} — Download & Guide`;
       appNameEl.textContent = selected.name;
