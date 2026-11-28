@@ -1,5 +1,27 @@
 [
   {
+    "slug": "whatchat",
+    "name": "WhatChat",
+    "tagline": "Ultra-secure, end-to-end encrypted private messaging, crystal HD WebRTC audio/video calls & encrypted media vault.",
+    "version": "1.0.0",
+    "packageId": "com.aistudio.securechat.qvkmwz",
+    "minAndroid": "Android 7.0+ (API 24)",
+    "sizeLabel": "18.2 MB",
+    "updatedAt": "2026-11-28",
+    "sha256": "4b68e7b1a5e12f0c78a3c990b7e289df68a91c7f4ea7c35e821b0dc372f8a192",
+    "readmePath": "apps/whatchat/README.md",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/whatchat-v1.0.0/WhatChat-v1.0.0.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/whatchat-v1.0.0",
+    "preview": {
+      "title": "WhatChat · E2EE Active",
+      "items": [
+        { "text": "Signal Double Ratchet + X3DH Keys", "done": true },
+        { "text": "HD WebRTC Audio & Video Calling", "done": true },
+        { "text": "Instant Guest Mode · Voice Notes", "done": true }
+      ]
+    }
+  },
+  {
     "slug": "crisppdf",
     "name": "CrispPDF",
     "tagline": "Ultra-lightweight (269 KB) Android PDF reader with full-pixel clarity, 1:1 vector zoom, and smooth page-by-page or vertical scrolling.",
