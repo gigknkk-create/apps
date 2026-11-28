@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "daylist",
+    "name": "Daylist",
+    "tagline": "A quiet, minimal Android To-Do app with Puter.js cloud sync and offline-first speed.",
+    "version": "1.0",
+    "packageId": "com.daylist.app",
+    "minAndroid": "Android 8.0+ (API 26)",
+    "sizeLabel": "2.6 MB",
+    "updatedAt": "2026-11-28",
+    "sha256": "41ee36128a9cba011c98f746082531ee7b31e3a3899746c21e2a84083d3ad3d6",
+    "readmePath": "apps/daylist/README.md",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/daylist-v1.0/Daylist-v1.0.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/daylist-v1.0"
+  }
+]
