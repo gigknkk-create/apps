@@ -2,21 +2,21 @@
   {
     "slug": "quickbill",
     "name": "QuickBill India",
-    "tagline": "Offline-first GST invoice maker, UPI billing & expense tracker for Indian freelancers and solo workers.",
-    "version": "1.0.0",
+    "tagline": "Offline-first GST invoice maker, UPI QR billing & expense tracker for Indian freelancers and solo workers.",
+    "version": "1.0.1",
     "packageId": "com.quickbill.india",
     "minAndroid": "Android 8.0+ (API 26)",
-    "sizeLabel": "16.5 MB",
+    "sizeLabel": "16.8 MB",
     "updatedAt": "2026-11-28",
-    "sha256": "3ab9c24f14966b38567bcb495cc8665f473792e54b993aee0d7964e8c923cd84",
+    "sha256": "fa62ad5682f02f6edfd8df28f712912eb33e37eeb27084c4f23a01d68a84fcd9",
     "readmePath": "apps/quickbill/README.md",
-    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/quickbill-v1.0.0/QuickBill-v1.0.0.apk",
-    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/quickbill-v1.0.0",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/quickbill-v1.0.1/QuickBill-v1.0.1.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/quickbill-v1.0.1",
     "preview": {
       "title": "Invoice #INV-0001",
       "items": [
         { "text": "GST Ready (CGST / SGST / IGST)", "done": true },
-        { "text": "A4 PDF & WhatsApp Direct Share", "done": true },
+        { "text": "Scannable UPI QR on PDF & WhatsApp", "done": true },
         { "text": "100% Offline · Zero Ads · Zero Login", "done": true }
       ]
     }
