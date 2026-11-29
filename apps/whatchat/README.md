@@ -8,26 +8,28 @@
 
 - **App Name:** WhatChat
 - **Package ID:** `com.aistudio.securechat.qvkmwz`
-- **Version:** `1.0.11`
+- **Version:** `14.0` (versionCode `14`)
 - **Architecture:** Android Kotlin, Jetpack Compose, WebRTC, Firebase Firestore, Android Keystore E2EE
 - **Minimum Android:** Android 7.0+ (API 24)
 - **Target Android:** Android 15 / 16 (API 36)
-- **Install Size:** 59.3 MB
+- **Install Size:** ~59.3 MB
 
 ## Features
 
-1. **Authentic Chatting App Icon:** Signature emerald chat bubble with talk tail and phone receiver across all Android adaptive and mipmap densities.
-2. **Double Ratchet + X3DH Encryption:** Every message and media payload is encrypted with ephemeral rotating keys.
-3. **Reliable Unread Message Badges:** Accurate, persistent unread message count badges on the chat list and bottom navigation bar that only clear when you enter the conversation.
-4. **WhatsApp & Telegram-Grade Background Notifications:** Android native `NotificationCompat.MessagingStyle` with conversation grouping, sender avatars, and multi-message thread stacking.
-5. **Direct Inline Reply & Mark Read Actions:** Type replies directly from the notification shade using `RemoteInput`, or tap "Mark as read" instantly.
-6. **Disappearing Messages:** Auto-delete timer in 3-dots menu (2 minutes after seen, 24h, 7d) and automatic scroll-up destruction.
-7. **Spam-Free Clean Notifications:** Phantom missed call alerts permanently eliminated with verified active ring matching and silent background service.
-8. **HD WebRTC Audio & Video Calling:** Encrypted peer-to-peer real-time calls.
-9. **Voice Notes with Waveforms:** In-app audio recording and playback.
-10. **Instant Guest Access:** One-tap sign in without needing complex OAuth setups.
-11. **Saved Notes Vault:** Encrypted personal cloud storage for thoughts and attachments.
-12. **Luxury OLED Dark Mode:** Signature WhatsApp/Signal high-contrast UI with cyan read receipts.
+1. **Self-Healing E2EE Encryption:** Instant recovery from session key mismatches across fresh installs, app restores, and multi-device setups.
+2. **Automatic Public Key Sync:** Device automatically verifies and publishes Identity (`IK`) and Signed PreKey (`SPK`) to Firestore upon sign-in, startup, and reconnect.
+3. **Peer Key Rotation Detection:** Senders detect when a recipient has reinstalled or rotated keys, retiring stale ratchet sessions cleanly.
+4. **Pure 3-DH Handshake:** Switched to deterministic 3-DH X3DH to eliminate one-time prekey desynchronization across multi-device installs.
+5. **Authentic Chatting App Icon:** Signature emerald chat bubble with talk tail and phone receiver across all Android adaptive and mipmap densities.
+6. **Reliable Unread Message Badges:** Accurate, persistent unread message count badges on the chat list and bottom navigation bar that only clear when you enter the conversation.
+7. **WhatsApp & Telegram-Grade Background Notifications:** Android native `NotificationCompat.MessagingStyle` with conversation grouping, sender avatars, and multi-message thread stacking.
+8. **Direct Inline Reply & Mark Read Actions:** Type replies directly from the notification shade using `RemoteInput`, or tap "Mark as read" instantly.
+9. **Disappearing Messages:** Auto-delete timer in 3-dots menu (2 minutes after seen, 24h, 7d) and automatic scroll-up destruction.
+10. **HD WebRTC Audio & Video Calling:** Encrypted peer-to-peer real-time calls.
+11. **Voice Notes with Waveforms:** In-app audio recording and playback.
+12. **Instant Guest Access:** One-tap sign in without needing complex OAuth setups.
+13. **Saved Notes Vault:** Encrypted personal cloud storage for thoughts and attachments.
+14. **Luxury OLED Dark Mode:** Signature WhatsApp/Signal high-contrast UI with cyan read receipts.
 
 ## Permissions
 
@@ -39,6 +41,6 @@
 
 ## Download & Installation
 
-- **Direct APK Download:** [Download WhatChat v1.0.11 APK](https://github.com/gigknkk-create/apps/releases/download/whatchat-v1.0.11/WhatChat-v1.0.11.apk)
-- **GitHub Release:** [WhatChat v1.0.11 Release](https://github.com/gigknkk-create/apps/releases/tag/whatchat-v1.0.11)
+- **Direct APK Download:** [Download WhatChat v14.0 APK](https://github.com/gigknkk-create/apps/releases/download/whatchat-v14.0/WhatChat-v14.0.apk)
+- **GitHub Release:** [WhatChat v14.0 Release](https://github.com/gigknkk-create/apps/releases/tag/whatchat-v14.0)
 - **Source Code:** [gigknkk-create/whatchat](https://github.com/gigknkk-create/whatchat)
