@@ -8,11 +8,11 @@
 
 - **App Name:** WhatChat
 - **Package ID:** `com.aistudio.securechat.qvkmwz`
-- **Version:** `16.0` (versionCode `16`)
+- **Version:** `16.1` (versionCode `17`)
 - **Architecture:** Android Kotlin, Jetpack Compose, WebRTC, Firebase Firestore, Android Keystore E2EE
 - **Minimum Android:** Android 7.0+ (API 24)
 - **Target Android:** Android 15 / 16 (API 36)
-- **Install Size:** ~59.3 MB
+- **Install Size:** ~59.5 MB
 
 ## Features
 
@@ -43,6 +43,6 @@
 
 ## Download & Installation
 
-- **Direct APK Download:** [Download WhatChat v16.0 APK](https://github.com/gigknkk-create/apps/releases/download/whatchat-v16.0/WhatChat-v16.0.apk)
-- **GitHub Release:** [WhatChat v16.0 Release](https://github.com/gigknkk-create/apps/releases/tag/whatchat-v16.0)
+- **Direct APK Download:** [Download WhatChat v16.1 APK](https://github.com/gigknkk-create/apps/releases/download/whatchat-v16.1/WhatChat-v16.1.apk)
+- **GitHub Release:** [WhatChat v16.1 Release](https://github.com/gigknkk-create/apps/releases/tag/whatchat-v16.1)
 - **Source Code:** [gigknkk-create/whatchat](https://github.com/gigknkk-create/whatchat)
