@@ -7,7 +7,7 @@
 ## Specifications
 
 - **App Name:** WhatChat
-- **Package ID:** `com.aistudio.securechat.qvkmwz`
+- **Package ID:** `com.gigknkk.whatchat`
 - **Version:** `16.1` (versionCode `17`)
 - **Architecture:** Android Kotlin, Jetpack Compose, WebRTC, Firebase Firestore, Android Keystore E2EE
 - **Minimum Android:** Android 7.0+ (API 24)
