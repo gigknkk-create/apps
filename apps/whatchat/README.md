@@ -7,12 +7,20 @@
 ## Specifications
 
 - **App Name:** WhatChat
-- **Package ID:** `com.gigknkk.whatchat`
-- **Version:** `16.1` (versionCode `17`)
+- **Package ID:** `com.aistudio.securechat.qvkmwz`
+- **Version:** `16.2` (versionCode `18`)
 - **Architecture:** Android Kotlin, Jetpack Compose, WebRTC, Firebase Firestore, Android Keystore E2EE
 - **Minimum Android:** Android 7.0+ (API 24)
 - **Target Android:** Android 15 / 16 (API 36)
-- **Install Size:** ~59.5 MB
+- **Install Size:** ~36.8 MB (AAB Bundle) / ~59.5 MB (Full APK)
+
+## What's New in v16.2 (Google Play Store AAB & Launch Crash Fix)
+
+1. **Google Play Store AAB Launch Crash Resolved:** Extracted uncompressed native WebRTC JNI libraries (`libjingle_peerconnection_so.so`) directly onto the device upon install (`useLegacyPackaging = true`), completely resolving page-alignment and dynamic split extraction crashes on Android 14/15/16.
+2. **Robust Firebase Runtime Fallback:** Added explicit production Firebase initialization fallback with official API credentials, preventing auth/firestore startup exceptions when `FirebaseInitProvider` timing varies across devices.
+3. **Lazy WebRTC EGL Context Initialization:** Video render context creation is deferred until an active video call is initiated, guaranteeing clean and instant application cold starts.
+4. **Resilient Telecom & Watchdog Services:** Wrapped Android Telecom subsystem bindings in exception-safe guards to eliminate any OEM-specific telephony crashes on MIUI, HyperOS, and vanilla Android.
+5. **Full Google Play Console Keystore Parity:** Aligned with the official registered Play Store upload key and `com.aistudio.securechat.qvkmwz` package ID for zero signature or package mismatches.
 
 ## Features
 
@@ -43,6 +51,6 @@
 
 ## Download & Installation
 
-- **Direct APK Download:** [Download WhatChat v16.1 APK](https://github.com/gigknkk-create/apps/releases/download/whatchat-v16.1/WhatChat-v16.1.apk)
-- **GitHub Release:** [WhatChat v16.1 Release](https://github.com/gigknkk-create/apps/releases/tag/whatchat-v16.1)
+- **Direct APK Download:** [Download WhatChat v16.0 APK](https://github.com/gigknkk-create/apps/releases/download/whatchat-v16.0/WhatChat-v16.0.apk)
+- **GitHub Release:** [WhatChat v16.0 Release](https://github.com/gigknkk-create/apps/releases/tag/whatchat-v16.0)
 - **Source Code:** [gigknkk-create/whatchat](https://github.com/gigknkk-create/whatchat)
