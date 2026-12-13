@@ -4,22 +4,22 @@
 
 ---
 
-## Live Links & Downloads (v2.0.0)
+## Live Links & Downloads (v2.1.0)
 - **Prince Apps Store Page:** https://prince-apps.pages.dev
 - **Apps Showcase & Download Page:** https://gigknkk-create.github.io/apps/?app=gully-cricket-live
-- **Direct Signed APK Download (`44.72 MB`, GitHub Releases CDN):** https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.0.0/gully-cricket-live-v2.0.0.apk
-- **Direct Signed APK Mirror (Google Drive):** https://drive.google.com/open?id=1L0zT__HDroNk5I97MusgvoTPOf08K00h
-- **Play-Ready AAB Backup (`26.1 MB`):** `gdrive:Prince/APKs/gully-cricket-live/gully-cricket-live-v2.0.0.aab`
+- **Direct Signed APK Download (`44.74 MB`, GitHub Releases CDN):** https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.1.0/gully-cricket-live-v2.1.0.apk
+- **Direct Signed APK Mirror (Google Drive):** https://drive.google.com/open?id=1zW19IjEFAPeF413AgyequhTPpatMOX6u
+- **Play-Ready AAB Backup (`26.36 MB`):** `gdrive:Prince/APKs/gully-cricket-live/gully-cricket-live-v2.1.0.aab`
 - **Firebase Project (Live):** `gully-cricket-c3794` (Guest Anonymous Auth + Cloud Firestore + Hardened Rules + Composite Indexes)
 - **Persistent Keystore Vault:** `gdrive:Prince/Keystores/gully-cricket-live/`
 
 ## Release Metadata
 - **Package ID:** `com.prince.gullycricketlive`
-- **Version:** `2.0.0` (`versionCode: 4`)
+- **Version:** `2.1.0` (`versionCode: 5`)
 - **Min SDK / Target SDK / Compile SDK:** `24` (Android 7.0+) / `35` / `35`
 - **ABIs Included:** `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` (native WebRTC `libjingle_peerconnection_so.so`)
-- **APK SHA-256:** `633e876ed6f1e6ce4e799a3fe1ad960452b88b6d1c17daddddf8ef008dfd5953`
-- **AAB SHA-256:** `73b2780525412bc488fde5d2d4b4437bb5eb206fa39836965119b91000267dc4`
+- **APK SHA-256:** `d43d8e58dde8dd361f6e3aa8d5f4241e587a1edfc8c51e19a4f5d65fb19c34a2`
+- **AAB SHA-256:** `d9c339e2d79c26283e48a4ad84ea026b8006256307e79cb3522962f8e8c02e3c`
 - **In-App Auto-Updater:** Built-in `PrinceAppUpdater` checks `https://prince-apps.pages.dev/apps.json` on launch.
 
 ---
@@ -66,8 +66,8 @@
 
 ---
 
-## Verified Test & Build Evidence (v2.0.0)
+## Verified Test & Build Evidence (v2.1.0)
 - **JVM JUnit Tests (`CricketScoringEngineTest` + `TournamentAndDlsTest`):** `17/17 passed`, `0 failed`, `0 errors`, `0 skipped`. XML reports saved in [`docs/`](./docs/).
 - **Release Cloud Build (GitHub Actions):** `:app:testDebugUnitTest`, `:app:bundleRelease`, `:app:assembleRelease` (`minifyReleaseWithR8`, `shrinkReleaseRes`, `lintVitalRelease`) exited `0`.
-- **Binary Validation:** `bundletool validate` PASSED, `jarsigner -verify` PASSED on `.aab`, `apksigner verify` (v2, 1 signer) PASSED on `.apk`, `aapt2 dump badging` confirmed `versionCode=4`, `versionName=2.0.0`, `targetSdkVersion=35`.
+- **Binary Validation:** `bundletool validate` PASSED, `jarsigner -verify` PASSED on `.aab`, `apksigner verify` (v2, 1 signer) PASSED on `.apk`, `aapt2 dump badging` confirmed `versionCode=5`, `versionName=2.1.0`, `targetSdkVersion=35`.
 - **Install Steps:** Download the signed `.apk` on Android 7.0+ and open it (allow "Install unknown apps" if prompted), or upload the signed `.aab` directly to Google Play Console.

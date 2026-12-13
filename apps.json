@@ -2,30 +2,30 @@
   {
     "slug": "gully-cricket-live",
     "name": "Gully Cricket Live",
-    "tagline": "Professional native Kotlin + Jetpack Compose cricket scoring, unlimited overs, DLS, tournaments & WebRTC HD live broadcasting with TV scoreboard overlays.",
-    "version": "2.0.0",
+    "tagline": "Professional native Kotlin + Jetpack Compose cricket scoring, unlimited overs, DLS, tournaments & WebRTC HD live broadcasting with 3/4 operator & auto-rotate full-screen viewer.",
+    "version": "2.1.0",
     "packageId": "com.prince.gullycricketlive",
     "minAndroid": "Android 7.0+ (API 24)",
-    "sizeLabel": "44.7 MB (APK) / 26.1 MB (AAB)",
+    "sizeLabel": "44.74 MB (APK) / 26.36 MB (AAB)",
     "updatedAt": "2026-12-13",
-    "sha256": "633e876ed6f1e6ce4e799a3fe1ad960452b88b6d1c17daddddf8ef008dfd5953",
-    "releaseNotes": "v2.0.0 Pro Broadcast & Tournament Release: Unlimited Overs (no fixed cap), official ICC DLS calculator, My Teams & Player Profiles (photos, jersey #, C/WK, career stats), Tournament Group Stages + Knockouts + Points Table & NRR, 4 TV scoreboard designs + synced lower-third graphics, camera pause/resume, audio mute, non-interrupting Scorecard/Squads tabs, Hindi/English + Voice/TTS commentary, Settings/Auth/JSON Backup & Restore.",
+    "sha256": "d43d8e58dde8dd361f6e3aa8d5f4241e587a1edfc8c51e19a4f5d65fb19c34a2",
+    "releaseNotes": "v2.1.0 Live Broadcast UX Release: Broadcaster-only 3/4-screen Video Operator + 1-Tap Scorecard, auto-rotate Full-Screen Live Viewer (0ms seamless WebRTC rebind), and clean Portrait Live Video with Scorecard, Squads & Ball-by-Ball directly underneath.",
     "readmePath": "apps/gully-cricket-live/README.md",
-    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.0.0/gully-cricket-live-v2.0.0.apk",
-    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/gully-cricket-live-v2.0.0",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.1.0/gully-cricket-live-v2.1.0.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/gully-cricket-live-v2.1.0",
     "preview": {
-      "title": "Gully Cricket Live \u00b7 TV Broadcast",
+      "title": "Gully Cricket Live \u00b7 v2.1.0",
       "items": [
         {
-          "text": "Unlimited Overs, Official Laws & DLS Calculator",
+          "text": "3/4 Broadcaster Operator + 1-Tap Scorecard",
           "done": true
         },
         {
-          "text": "WebRTC HD Live Stream + 4-Theme TV Scoreboard",
+          "text": "Auto-Rotate Full-Screen Live Viewer (0ms)",
           "done": true
         },
         {
-          "text": "Tournaments (NRR/Knockouts), Teams & Hindi/EN Voice",
+          "text": "Unlimited Overs, DLS, Tournaments & Squads",
           "done": true
         }
       ]
