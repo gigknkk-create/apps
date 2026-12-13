@@ -2,30 +2,30 @@
   {
     "slug": "gully-cricket-live",
     "name": "Gully Cricket Live",
-    "tagline": "Professional native Kotlin + Jetpack Compose cricket scoring, unlimited overs, DLS, tournaments & WebRTC HD live broadcasting with 3/4 operator & auto-rotate full-screen viewer.",
-    "version": "2.1.0",
+    "tagline": "Professional native Kotlin + Jetpack Compose cricket scoring, unlimited overs, DLS, tournaments & WebRTC HD live broadcasting with pure TV video viewer & 3/4 broadcaster operator.",
+    "version": "2.2.0",
     "packageId": "com.prince.gullycricketlive",
     "minAndroid": "Android 7.0+ (API 24)",
     "sizeLabel": "44.74 MB (APK) / 26.36 MB (AAB)",
     "updatedAt": "2026-12-13",
-    "sha256": "d43d8e58dde8dd361f6e3aa8d5f4241e587a1edfc8c51e19a4f5d65fb19c34a2",
-    "releaseNotes": "v2.1.0 Live Broadcast UX Release: Broadcaster-only 3/4-screen Video Operator + 1-Tap Scorecard, auto-rotate Full-Screen Live Viewer (0ms seamless WebRTC rebind), and clean Portrait Live Video with Scorecard, Squads & Ball-by-Ball directly underneath.",
+    "sha256": "1240dae28e94a2a8d4d6e5873aa6e556687e735206c5de06ae88401cff84ca35",
+    "releaseNotes": "v2.2.0 Clean Pure-Video Viewer: Viewer shows ONLY clean Live Video + Video Scoreboard (zero permanent buttons/top bar, tap reveals 3.5s auto-hide controls), Portrait includes Scorecard/Squads/Ball-by-Ball below with 1-tap Pure Video-Only mode, Landscape auto-switches to 100% pure Video + Scoreboard, plus WebRTC heartbeat stability fix.",
     "readmePath": "apps/gully-cricket-live/README.md",
-    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.1.0/gully-cricket-live-v2.1.0.apk",
-    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/gully-cricket-live-v2.1.0",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.2.0/gully-cricket-live-v2.2.0.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/gully-cricket-live-v2.2.0",
     "preview": {
-      "title": "Gully Cricket Live \u00b7 v2.1.0",
+      "title": "Gully Cricket Live \u00b7 v2.2.0",
       "items": [
         {
-          "text": "3/4 Broadcaster Operator + 1-Tap Scorecard",
+          "text": "Pure TV Viewer (Only Video + Video Scoreboard)",
           "done": true
         },
         {
-          "text": "Auto-Rotate Full-Screen Live Viewer (0ms)",
+          "text": "Auto-Rotate Full-Screen & Portrait Match Feed",
           "done": true
         },
         {
-          "text": "Unlimited Overs, DLS, Tournaments & Squads",
+          "text": "Broadcaster-Only 3/4 Operator + Unlimited Overs",
           "done": true
         }
       ]
