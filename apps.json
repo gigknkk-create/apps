@@ -1,5 +1,37 @@
 [
   {
+    "slug": "gully-cricket-live",
+    "name": "Gully Cricket Live",
+    "tagline": "Professional native Kotlin + Jetpack Compose cricket scoring, unlimited overs, DLS, tournaments & WebRTC HD live broadcasting with TV scoreboard overlays.",
+    "version": "2.0.0",
+    "packageId": "com.prince.gullycricketlive",
+    "minAndroid": "Android 7.0+ (API 24)",
+    "sizeLabel": "44.7 MB (APK) / 26.1 MB (AAB)",
+    "updatedAt": "2026-12-13",
+    "sha256": "633e876ed6f1e6ce4e799a3fe1ad960452b88b6d1c17daddddf8ef008dfd5953",
+    "releaseNotes": "v2.0.0 Pro Broadcast & Tournament Release: Unlimited Overs (no fixed cap), official ICC DLS calculator, My Teams & Player Profiles (photos, jersey #, C/WK, career stats), Tournament Group Stages + Knockouts + Points Table & NRR, 4 TV scoreboard designs + synced lower-third graphics, camera pause/resume, audio mute, non-interrupting Scorecard/Squads tabs, Hindi/English + Voice/TTS commentary, Settings/Auth/JSON Backup & Restore.",
+    "readmePath": "apps/gully-cricket-live/README.md",
+    "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/gully-cricket-live-v2.0.0/gully-cricket-live-v2.0.0.apk",
+    "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/gully-cricket-live-v2.0.0",
+    "preview": {
+      "title": "Gully Cricket Live \u00b7 TV Broadcast",
+      "items": [
+        {
+          "text": "Unlimited Overs, Official Laws & DLS Calculator",
+          "done": true
+        },
+        {
+          "text": "WebRTC HD Live Stream + 4-Theme TV Scoreboard",
+          "done": true
+        },
+        {
+          "text": "Tournaments (NRR/Knockouts), Teams & Hindi/EN Voice",
+          "done": true
+        }
+      ]
+    }
+  },
+  {
     "slug": "whatchat",
     "name": "WhatChat",
     "tagline": "Ultra-secure, end-to-end encrypted private messaging, crystal HD WebRTC audio/video calls & encrypted media vault.",
@@ -14,11 +46,20 @@
     "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/whatchat-v16.2/WhatChat-v16.2.apk",
     "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/whatchat-v16.2",
     "preview": {
-      "title": "WhatChat · E2EE Active",
+      "title": "WhatChat \u00b7 E2EE Active",
       "items": [
-        { "text": "Signal Double Ratchet + X3DH Keys", "done": true },
-        { "text": "HD WebRTC Audio & Video Calling", "done": true },
-        { "text": "Instant Guest Mode · Voice Notes", "done": true }
+        {
+          "text": "Signal Double Ratchet + X3DH Keys",
+          "done": true
+        },
+        {
+          "text": "HD WebRTC Audio & Video Calling",
+          "done": true
+        },
+        {
+          "text": "Instant Guest Mode \u00b7 Voice Notes",
+          "done": true
+        }
       ]
     }
   },
@@ -36,11 +77,20 @@
     "downloadUrl": "https://github.com/gigknkk-create/apps/releases/download/crisppdf-v1.0.0/CrispPDF-v1.0.0.apk",
     "releaseUrl": "https://github.com/gigknkk-create/apps/releases/tag/crisppdf-v1.0.0",
     "preview": {
-      "title": "CrispPDF · 1 / 12",
+      "title": "CrispPDF \u00b7 1 / 12",
       "items": [
-        { "text": "Full-pixel rendering + 1:1 vector zoom", "done": true },
-        { "text": "Smooth scroll-down & page-by-page modes", "done": true },
-        { "text": "269 KB · Zero ads · Minimalist UI", "done": true }
+        {
+          "text": "Full-pixel rendering + 1:1 vector zoom",
+          "done": true
+        },
+        {
+          "text": "Smooth scroll-down & page-by-page modes",
+          "done": true
+        },
+        {
+          "text": "269 KB \u00b7 Zero ads \u00b7 Minimalist UI",
+          "done": true
+        }
       ]
     }
   },
@@ -60,9 +110,18 @@
     "preview": {
       "title": "Invoice #INV-0001",
       "items": [
-        { "text": "GST Ready (CGST / SGST / IGST)", "done": true },
-        { "text": "Scannable UPI QR on PDF & WhatsApp", "done": true },
-        { "text": "100% Offline · Zero Ads · Zero Login", "done": true }
+        {
+          "text": "GST Ready (CGST / SGST / IGST)",
+          "done": true
+        },
+        {
+          "text": "Scannable UPI QR on PDF & WhatsApp",
+          "done": true
+        },
+        {
+          "text": "100% Offline \u00b7 Zero Ads \u00b7 Zero Login",
+          "done": true
+        }
       ]
     }
   },
@@ -82,9 +141,18 @@
     "preview": {
       "title": "Today",
       "items": [
-        { "text": "Finish reading design notes", "done": true },
-        { "text": "Pick up groceries on the way", "done": false },
-        { "text": "Review weekly plan", "done": false }
+        {
+          "text": "Finish reading design notes",
+          "done": true
+        },
+        {
+          "text": "Pick up groceries on the way",
+          "done": false
+        },
+        {
+          "text": "Review weekly plan",
+          "done": false
+        }
       ]
     }
   }
